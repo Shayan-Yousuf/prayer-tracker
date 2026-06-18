@@ -1,0 +1,10 @@
+*.exe
+*.obj
+*.o
+*.pdb
+*.log
+*.dll
+build/
+bin/
+.vscode/
+imgui.ini
